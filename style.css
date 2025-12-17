@@ -1,0 +1,904 @@
+/* --- 1. VARIABLES & RESET --- */
+:root {
+    /* Color Palette */
+    --color-brown: #4A403A; 
+    --color-beige: #F5F1E9; /* Warm Cream */
+    --color-text-dark: #1E1E1E;
+    --color-white: #FFFFFF;
+    --color-black: #000000; 
+    --color-gray-light: #E0DED7; /* Used for borders */
+    --color-gray-medium: #636363; /* Used for subtle text */
+    
+    /* Accent for graphic lines/borders */
+    --color-accent-line: #BBBBB1; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text-dark);
+    background-color: var(--color-white);
+    -webkit-font-smoothing: antialiased; /* Better font rendering */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.beige-bg {
+    background-color: var(--color-beige);
+}
+.white-bg {
+    background-color: var(--color-white);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 60px;
+    color: var(--color-brown);
+}
+
+
+/* --- 2. TYPOGRAPHY & HEADING STYLE --- */
+h1 {
+    font-size: 4.5rem; 
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: var(--color-black);
+}
+h1 strong {
+    color: var(--color-black); 
+}
+h2 {
+    font-size: 2.5rem;
+}
+h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+/* --- 3. CTA BUTTONS (Matching Image Visual) --- */
+.cta-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    border-color: var(--color-brown);
+}
+
+.btn-primary:hover {
+    background-color: #635851; 
+    border-color: #635851;
+}
+
+.btn-secondary {
+    background-color: var(--color-white);
+    color: var(--color-text-dark);
+    border: 1px solid #D0D0D0; /* Light gray border for clean outline */
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-beige);
+    border-color: var(--color-beige);
+}
+
+.btn-large {
+    font-size: 1.1rem;
+    padding: 18px 40px;
+}
+
+
+/* --- 4. HERO SECTION (Full-Width Banner Style) --- */
+
+.hero-section {
+    padding: 150px 0 100px 0;
+    text-align: center;
+    position: relative; 
+    padding-top: 0; 
+}
+
+/* Styles for the logo and navigation wrapper */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0; /* Vertical padding for the top of the header */
+    margin-bottom: 50px; /* Space above the main H1 */
+}
+
+.text-logo {
+    text-decoration: none;
+    color: var(--color-brown); 
+    font-weight: 700;
+    font-size: 1.5rem;
+    padding: 10px 0;
+    transition: opacity 0.3s;
+}
+
+.text-logo:hover {
+    opacity: 0.8;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--color-text-dark);
+    font-weight: 500;
+    margin-left: 30px; /* Spacing between navigation links */
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--color-brown);
+}
+
+.hero-section .subtext {
+    font-size: 1.35rem; 
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-weight: 300;
+    color: #4A4A4A; 
+}
+.hero-section .subtext strong {
+    font-weight: 500;
+    color: var(--color-brown);
+}
+
+/* --- 5. PROBLEM & SOLUTION SECTION STYLING --- */
+.problem-grid, .service-cards-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.problem-card h3 {
+    color: var(--color-brown);
+    margin-bottom: 10px;
+}
+
+.solution-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+.solution-item {
+    padding: 20px;
+    border-left: 3px solid var(--color-brown);
+}
+.solution-item p {
+    font-weight: 300;
+}
+.solution-item strong {
+    font-weight: 500;
+}
+
+
+/* --- 6. SERVICES OVERVIEW --- */
+.service-card {
+    border: 1px solid var(--color-gray-light); 
+    padding: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.service-card:hover {
+    background-color: var(--color-beige);
+}
+
+.service-card h3 {
+    color: var(--color-brown);
+    margin-bottom: 15px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--color-brown);
+    text-decoration: none;
+    font-weight: 500;
+}
+.card-link:hover {
+    text-decoration: underline;
+}
+
+
+/* --- 7. PROCESS SECTION --- */
+
+.process-flow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 20px; 
+    margin-top: 0; 
+}
+
+.process-step {
+    flex: 1;
+    padding: 0 15px;
+    text-align: center;
+    position: relative;
+    z-index: 2; 
+    background-color: var(--color-white); 
+}
+
+.step-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-brown);
+    margin-bottom: 10px;
+}
+
+.process-flow-line {
+    position: absolute;
+    height: 2px;
+    background-color: var(--color-gray-light); 
+    width: calc(100% - 150px); 
+    top: 30px; 
+    left: 75px; 
+    z-index: 1;
+}
+
+
+/* --- 8. WHY UNAYT SECTION --- */
+.reason-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.reason-grid ul {
+    list-style: none;
+    padding: 0;
+}
+.reason-grid li {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    font-weight: 300;
+}
+.reason-grid li strong {
+    font-weight: 500;
+    color: var(--color-brown);
+}
+
+/* --- 9. IMPACT COUNTER --- */
+.impact-counter {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.counter-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto 0 auto;
+}
+
+.counter-item {
+    flex: 1;
+}
+
+.count {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--color-brown);
+    line-height: 1;
+    margin-bottom: 5px;
+    transition: color 0.2s ease-in-out; 
+}
+
+.counter-item p {
+    font-size: 1.1rem;
+    color: var(--color-gray-medium);
+}
+
+/* --- 10. FINAL CTA & FOOTER --- */
+.final-cta {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    text-align: center;
+    padding: 80px 0;
+}
+
+.final-cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: var(--color-white);
+}
+
+.footer {
+    padding: 40px 0; 
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-gray-medium);
+    border-top: 1px solid var(--color-gray-light);
+}
+
+.footer-content {
+    margin-bottom: 20px;
+}
+
+.footer-nav {
+    margin: 15px 0;
+}
+.footer-nav a {
+    text-decoration: none;
+    color: var(--color-gray-medium); 
+    font-weight: 500;
+    transition: color 0.3s;
+    margin: 0 10px; 
+}
+.footer-nav a:hover {
+    color: var(--color-brown);
+}
+.footer-nav a:first-child {
+    margin-left: 0;
+}
+.footer-nav a:last-child {
+    margin-right: 0;
+}
+
+
+.social-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links span {
+    font-weight: 500;
+    color: var(--color-text-dark);
+}
+
+.social-links a {
+    color: var(--color-brown);
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--color-text-dark);
+}
+
+.copyright {
+    margin-top: 15px;
+    color: #A0A0A0;
+    font-size: 0.85rem;
+}
+
+
+/* --- 11. MEDIA QUERIES (Mobile Responsiveness) --- */
+@media (max-width: 900px) {
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2rem; }
+    
+    .hero-section { padding: 100px 0; }
+    
+    /* Stacking grids vertically */
+    .solution-list, .reason-grid, .counter-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .counter-grid {
+        gap: 0; 
+    }
+
+    .counter-item {
+        margin-bottom: 20px;
+    }
+
+    /* Process section stacking */
+    .process-flow {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+        margin-top: 0; 
+    }
+    .process-flow-line {
+        display: none; /* Hide horizontal line on mobile */
+    }
+    .process-step {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    /* Add separator on mobile for solution items */
+    .solution-item {
+        border-left: none;
+        border-bottom: 1px solid var(--color-gray-light);
+        padding-bottom: 30px;
+    }
+    .solution-item:last-child {
+        border-bottom: none;
+    }
+
+    /* Navigation stacking on mobile */
+    .nav-container {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+    .main-nav {
+        margin-top: 15px;
+    }
+    .main-nav a {
+        margin: 0 10px; 
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .cta-group { flex-direction: column; gap: 10px; }
+    .btn { width: 100%; text-align: center; }
+    .service-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .section-title {
+        margin-bottom: 40px;
+    }
+}
+
+
+/* --- 12. CHAT BOT WIDGET STYLES --- */
+
+/* Fixed position container for the entire widget */
+#chatbot-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999; 
+}
+
+/* Chat Toggle Button (The main icon) */
+.chat-toggle-btn {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+#chatbot-close-btn {
+    background: none;
+    color: var(--color-gray-medium);
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+    box-shadow: none;
+}
+
+.chat-toggle-btn:hover {
+    background-color: #635851;
+}
+#chatbot-close-btn:hover {
+    color: var(--color-brown);
+}
+
+/* Chat Window Container */
+.chat-window {
+    width: 300px;
+    height: 400px;
+    background-color: var(--color-white);
+    border-radius: 8px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 75px; 
+    right: 0;
+    transition: all 0.3s ease;
+}
+
+/* Hide/Show State */
+.hidden {
+    display: none;
+}
+#chatbot-open-btn.hidden {
+    display: none;
+}
+
+
+/* Header Styling */
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-beige);
+    color: var(--color-brown);
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--color-gray-light);
+}
+.chat-header h4 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Body Styling */
+.chat-body {
+    flex-grow: 1;
+    padding: 0; 
+    overflow-y: auto;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+}
+/* Container for messages, needed for accurate clearing and padding */
+#chat-body-content {
+    flex-grow: 1; 
+    padding: 15px; 
+}
+
+/* --- MESSAGE STYLES --- */
+.chat-message {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 18px;
+    max-width: 85%;
+    line-height: 1.4;
+    font-size: 0.9rem;
+    word-wrap: break-word; 
+}
+
+/* User Message Styles */
+.chat-message.user {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    margin-left: auto; 
+    border-bottom-right-radius: 4px; 
+}
+
+/* Bot Message Styles */
+.chat-message.bot {
+    background-color: var(--color-beige);
+    color: var(--color-text-dark);
+    margin-right: auto; 
+    border-bottom-left-radius: 4px; 
+}
+
+
+/* --- INTERACTION BUTTON STYLES --- */
+#chat-interactions {
+    padding: 15px; 
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: sticky; 
+    bottom: 0;
+    background-color: var(--color-white); 
+    border-top: 1px solid var(--color-gray-light);
+}
+
+.chat-option-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--color-beige);
+    color: var(--color-brown);
+    border: 1px solid var(--color-gray-light);
+    border-radius: 6px;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.chat-option-btn:hover {
+    background-color: #E6E1D9; 
+}
+
+
+/* Mobile Adjustments for Chatbot */
+@media (max-width: 600px) {
+    #chatbot-widget {
+        bottom: 15px;
+        right: 15px;
+    }
+    .chat-window {
+        width: 90vw; 
+        height: 80vh; 
+        bottom: 80px;
+        right: 5vw; 
+    }
+}
+
+
+/* --- 13. SECONDARY PAGE LAYOUTS --- */
+
+.page-header {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--color-gray-light);
+}
+
+.hero-subpage {
+    padding: 120px 0 80px 0;
+    text-align: center;
+}
+.hero-subpage h1 {
+    font-size: 3.5rem;
+    color: var(--color-brown);
+}
+.hero-subpage .subtext {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 20px auto 0 auto;
+    font-weight: 300;
+}
+
+/* Two-Column Layout (used on About page) */
+.two-column-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: left;
+}
+.two-column-layout h3 {
+    color: var(--color-brown);
+    margin-bottom: 10px;
+}
+.two-column-layout p {
+    font-weight: 300;
+}
+
+
+/* --- 14. CONTACT & AUDIT FORM STYLING --- */
+
+.contact-form-section, .audit-form-section {
+    padding: 80px 0;
+}
+
+.contact-form, .form-placeholder {
+    max-width: 600px;
+    margin: 40px auto 0 auto;
+    padding: 30px;
+    border: 1px solid var(--color-gray-light);
+    border-radius: 8px;
+    background-color: var(--color-white);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 1rem;
+    background-color: #fcfcfc;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: var(--color-brown);
+    outline: none;
+}
+
+.contact-form button[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.direct-contact-info {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-gray-light);
+}
+
+
+/* Audit Specific Styles */
+.audit-value-points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+.point-item {
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid var(--color-accent-line);
+    text-align: center;
+}
+.point-item h3 {
+    color: var(--color-brown);
+    margin-bottom: 5px;
+}
+
+
+/* --- 15. SERVICES PAGE DETAILS --- */
+.service-details-grid {
+    padding: 80px 0;
+}
+.service-detail-item {
+    margin-bottom: 60px;
+    padding: 40px;
+    border: 1px solid var(--color-gray-light);
+    border-radius: 8px;
+    background-color: var(--color-white);
+}
+
+.service-detail-item h3 {
+    font-size: 1.8rem;
+    color: var(--color-brown);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--color-beige);
+    padding-bottom: 10px;
+}
+.service-detail-item p {
+    margin-bottom: 20px;
+}
+.service-detail-item ul {
+    list-style-type: none;
+    padding: 0;
+}
+.service-detail-item li {
+    /* Using background SVG for custom bullet point */
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24"><path fill="%234A403A" d="M10 17l-5-5 1.41-1.42 3.59 3.59 7.59-7.59 1.41 1.42z"/></svg>') no-repeat left 8px center;
+    background-size: 12px;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* Media Query for Secondary Pages */
+@media (max-width: 768px) {
+    .hero-subpage { padding: 80px 0 50px 0; }
+    .hero-subpage h1 { font-size: 2.5rem; }
+    
+    .two-column-layout, .audit-value-points {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .service-detail-item {
+        padding: 20px;
+        margin-bottom: 40px;
+    }
+    .contact-form, .form-placeholder {
+        padding: 20px;
+    }
+}
+
+
+/* --- 16. FOUNDERS CALL TO ACTION (Consolidated Section) --- */
+.founders-cta {
+    padding: 80px 0; /* Increased padding */
+    background-color: var(--color-beige); /* Changed to beige for better visual contrast */
+    text-align: center;
+}
+
+.founders-cta .founders-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.founders-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px; /* Added spacing */
+    color: var(--color-brown); /* Ensures heading matches brand color */
+}
+
+.founders-cta .founders-subhead {
+    text-transform: uppercase;
+    color: var(--color-brown);
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+.founders-cta p {
+    margin-bottom: 30px;
+}
+
+
+/* --- 17. SCROLL TO TOP FEATURE (Consolidated Section) --- */
+#scroll-to-top-btn {
+    position: fixed;
+    bottom: 30px; /* Moved slightly up */
+    right: 30px; /* Moved slightly inward */
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 9000; 
+    
+    /* Display/Interaction Fixes */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    visibility: hidden; /* Hide by default, JavaScript changes visibility: visible */
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s;
+}
+
+#scroll-to-top-btn:hover {
+    background-color: #635851;
+    transform: scale(1.05);
+}
+
+/* Class used by JavaScript to hide the button */
+.hidden-arrow {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none;
+}
+
+/* Mobile adjustments for the button */
+@media (max-width: 600px) {
+    #scroll-to-top-btn {
+        bottom: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           /* This keeps logo and text in a perfect straight line */
+    padding: 20px 0;               /* Gives space above and below the logo */
+    max-width: 1200px;             /* Keeps the content from hitting the edges of the screen */
+    margin: 0 auto;                /* Centers the whole header on the page */
+}

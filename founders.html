@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leadership — UNAYT Strategy & Branding</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { --brand-brown: #7a5c41; --soft-beige: #f9f7f2; }
+        body { font-family: 'Manrope', sans-serif; color: #333; margin: 0; background-color: #fff; }
+        
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 25px 5%; border-bottom: 1px solid #eee; }
+        .text-logo { font-size: 1.6rem; font-weight: 800; letter-spacing: -1px; color: #111; text-decoration: none; }
+        .main-nav a { margin-left: 25px; text-decoration: none; color: #666; font-size: 0.95rem; font-weight: 500; }
+        .main-nav a.active { color: var(--brand-brown); font-weight: 700; }
+
+        .founder-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 50px;
+            margin-bottom: 40px;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 50px;
+            align-items: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.03);
+            border: 1px solid #f0f0f0;
+            transition: transform 0.3s ease;
+        }
+        .founder-card:hover { transform: translateY(-5px); }
+
+        .founder-photo-box img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .name-row { display: flex; align-items: center; gap: 15px; margin-bottom: 8px; }
+        .founder-name { font-size: 2rem; font-weight: 800; margin: 0; color: #111; }
+        .li-btn { color: #0077B5; font-size: 1.5rem; transition: 0.3s; }
+        
+        .founder-role { 
+            color: var(--brand-brown); 
+            text-transform: uppercase; 
+            font-weight: 800; 
+            font-size: 0.85rem; 
+            letter-spacing: 2px; 
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .bio-text { font-size: 1.1rem; line-height: 1.8; color: #444; margin-bottom: 25px; }
+        .expertise-row { display: flex; flex-wrap: wrap; gap: 10px; }
+        .tag { background: #efebe8; color: var(--brand-brown); padding: 6px 16px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; }
+
+        .synergy-section { text-align: center; padding: 100px 5%; background: #111; color: #fff; }
+
+        .footer-socials { display: flex; justify-content: center; gap: 25px; padding: 60px 0; background: #fff; }
+        .social-icon { text-decoration: none; color: #222; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+        .social-icon i { font-size: 1.5rem; }
+        .social-icon span { font-size: 0.65rem; font-weight: 700; color: #999; }
+
+        @media (max-width: 900px) {
+            .founder-card { grid-template-columns: 1fr; text-align: center; padding: 35px; }
+            .founder-photo-box { width: 250px; margin: 0 auto; }
+            .name-row { justify-content: center; }
+            .expertise-row { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="text-logo">UNAYT.</a>
+            <div class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="audit.html">Audit</a>
+                <a href="founders.html" class="active">Founders</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding: 100px 0; background-color: var(--soft-beige);">
+        <div class="container" style="max-width: 1100px; margin: 0 auto; padding: 0 20px;">
+            
+            <div style="text-align: center; margin-bottom: 80px;">
+                <h1 style="font-size: 3.5rem; font-weight: 800; margin: 0; letter-spacing: -2px;">The Core Engine.</h1>
+                <p style="font-size: 1.2rem; color: #666; margin-top: 20px;">A trinity of vision, strategy, and relentless execution.</p>
+            </div>
+
+            <div class="founder-card">
+                <div class="founder-photo-box">
+                    <img src="https://media.licdn.com/dms/image/v2/D5603AQFN2Cn1qSsX9g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718195083878?e=1767830400&v=beta&t=XRHxFEUikma9B1Gly6z5HX6Ew39pEKkmryf-NV6ypow" alt="Thapas Rayalu">
+                </div>
+                <div class="founder-info">
+                    <div class="name-row">
+                        <h2 class="founder-name">Thapas Rayalu</h2>
+                        <a href="https://www.linkedin.com/in/thapas-rayalu-05ba801a0/" target="_blank" class="li-btn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <span class="founder-role">Operations & Execution Mastery</span>
+                    <p class="bio-text">Thapas is the architect of action at UNAYT. He specializes in the rigorous transformation of high-level concepts into market-dominating realities. By engineering seamless operational infrastructures, he ensures that every client project is delivered with surgical precision and uncompromising quality.</p>
+                    <div class="expertise-row">
+                        <span class="tag">Structural Scaling</span>
+                        <span class="tag">Operational Excellence</span>
+                        <span class="tag">Performance Logistics</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="founder-card">
+                <div class="founder-photo-box">
+                    <img src="https://media.licdn.com/dms/image/v2/D5635AQFCDaMIygS-hQ/profile-framedphoto-shrink_800_800/B56ZpTn0JmKAAg-/0/1762339537758?e=1766559600&v=beta&t=u7vU_K12nu5dbhnrXYZV4IVNE5aPsnAf2irOHEPJ46w" alt="Tutika Yamini">
+                </div>
+                <div class="founder-info">
+                    <div class="name-row">
+                        <h2 class="founder-name">Tutika Yamini</h2>
+                        <a href="https://www.linkedin.com/in/tutika-yamini/" target="_blank" class="li-btn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <span class="founder-role">Strategy & Cognitive Insights</span>
+                    <p class="bio-text">Yamini brings an unparalleled depth of analytical intelligence to the team. Her expertise in market psychology and data science allows UNAYT to decode complex consumer behaviors. She builds the logical blueprints that ensure our brands don't just exist—they resonate and command attention.</p>
+                    <div class="expertise-row">
+                        <span class="tag">Consumer Psychology</span>
+                        <span class="tag">Data Intelligence</span>
+                        <span class="tag">Strategic Architecture</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="founder-card">
+                <div class="founder-photo-box">
+                    <img src="https://media.licdn.com/dms/image/v2/D4D03AQHSyso1Ucw24w/profile-displayphoto-shrink_400_400/B4DZdu1BflHMAg-/0/1749911084055?e=1767830400&v=beta&t=dDXVJmapdZnDCPOQCoZqY1KkUD6ewpkCDeBacypTzkc" alt="Adari Sai Sumanth">
+                </div>
+                <div class="founder-info">
+                    <div class="name-row">
+                        <h2 class="founder-name">Adari Sai Sumanth</h2>
+                        <a href="https://www.linkedin.com/in/adari-sai-sumanth-59a3b01aa/" target="_blank" class="li-btn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <span class="founder-role">Vision & Future Growth</span>
+                    <p class="bio-text">Sumanth is the visionary pulse of the firm. He is dedicated to identifying the "next" in global business, helping brands stay ahead of the curve through disruptive innovation. His leadership ensures that UNAYT remains a forward-looking partner for companies ready to lead their industries.</p>
+                    <div class="expertise-row">
+                        <span class="tag">Disruptive Innovation</span>
+                        <span class="tag">Future-Proofing</span>
+                        <span class="tag">Global Business Growth</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="synergy-section">
+        <h2 style="font-size: 2.5rem; margin-bottom: 20px;">The Power of One.</h2>
+        <p style="max-width: 700px; margin: 0 auto; line-height: 1.8; color: #ccc; font-size: 1.1rem;">
+            Individual brilliance is our foundation, but collective synergy is our strength. At UNAYT, we don't operate in silos. Every vision is validated by data, and every strategy is powered by execution. That is the UNAYT advantage.
+        </p>
+    </section>
+
+    <footer class="footer-socials">
+        <a href="https://wa.me/917981839178" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i><span>WA</span></a>
+        <a href="https://instagram.com/unayt" target="_blank" class="social-icon"><i class="fab fa-instagram"></i><span>IG</span></a>
+        <a href="https://facebook.com/unayt" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i><span>FB</span></a>
+        <a href="https://x.com/unayt" target="_blank" class="social-icon"><i class="fa-brands fa-x-twitter"></i><span>X</span></a>
+        <a href="https://linkedin.com/company/unayt" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i><span>IN</span></a>
+        <a href="https://youtube.com/@unayt" target="_blank" class="social-icon"><i class="fab fa-youtube"></i><span>YT</span></a>
+    </footer>
+
+</body>
+</html>

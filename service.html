@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — Brand Strategy, Social Media, Events | UNAYT</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> 
+    
+    <style>
+        /* 1. CONSISTENT NAVIGATION */
+        .active-nav {
+            color: #7a5c41 !important;
+            font-weight: 700;
+            border-bottom: 2px solid #7a5c41;
+        }
+
+        a, button, .btn, .service-card {
+            cursor: pointer !important;
+            transition: all 0.3s ease;
+        }
+
+        .main-nav a:hover {
+            color: #7a5c41;
+            transform: translateY(-1px);
+        }
+
+        /* 2. UPDATED PREMIUM CARD STYLING */
+        .service-card {
+            background: #fff;
+            border: 1px solid #E0DED7;
+            border-radius: 12px;
+            padding: 35px;
+            position: relative;
+            overflow: hidden;
+            text-align: left;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .service-card:hover {
+            border-color: #7a5c41;
+            box-shadow: 0 15px 35px rgba(122, 92, 65, 0.08);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-num {
+            font-weight: 700;
+            color: #7a5c41;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .card-header h3 {
+            color: #1a1a1a;
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .toggle-icon {
+            font-size: 1.1rem;
+            color: #7a5c41;
+            background: #f9f7f2;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.4s ease;
+        }
+
+        /* Hidden Content Logic */
+        .card-content {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        /* Active State (When Clicked) */
+        .service-card.active {
+            border-color: #7a5c41;
+            background: #fff;
+            transform: scale(1.02);
+        }
+
+        .service-card.active .card-content {
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .service-card.active .toggle-icon {
+            transform: rotate(45deg);
+            background: #7a5c41;
+            color: #fff;
+        }
+
+        .card-content p {
+            color: #636363;
+            line-height: 1.7;
+        }
+
+        .card-content ul {
+            margin-top: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .card-content li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            color: #1a1a1a;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .card-content li::before {
+            content: "→";
+            margin-right: 12px;
+            color: #7a5c41;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="page-header">
+        <div class="container" style="text-align: center; padding: 20px 0;">
+            <a href="index.html" class="brand-logo">
+                <img src="images/main.png" alt="UNAYT Brand Logo" style="max-height: 60px;">
+            </a>
+            
+            <nav class="main-nav" style="margin-top: 25px; display: flex; justify-content: center; gap: 30px;">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="service.html" class="active-nav">Services</a> 
+                <a href="audit.html">Audit</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-subpage white-bg" style="padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h1>Our Services: From Identity to Impact.</h1>
+                <p class="subtext" style="max-width: 800px; margin: 0 auto;">Choose a service below to see how we help emerging brands thrive.</p>
+            </div>
+        </section>
+
+        <section class="service-details-grid beige-bg" style="padding: 80px 0;">
+            <div class="container">
+                <div class="service-detail-container" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+                    
+                    <div class="service-card" onclick="this.classList.toggle('active')">
+                        <div class="card-header">
+                            <div>
+                                <span class="service-num">PHASE 01</span>
+                                <h3>Brand Identity & Clarity</h3>
+                            </div>
+                            <div class="toggle-icon"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="card-content">
+                            <p>This is the foundation of everything we do. We help you articulate your mission and build a cohesive visual identity that commands trust.</p>
+                            <ul>
+                                <li>Brand Workshops & Positioning</li>
+                                <li>Logo & Visual Identity System</li>
+                                <li>Tone of Voice Guidelines</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="service-card" onclick="this.classList.toggle('active')">
+                        <div class="card-header">
+                            <div>
+                                <span class="service-num">PHASE 02</span>
+                                <h3>Visibility & Social Strategy</h3>
+                            </div>
+                            <div class="toggle-icon"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="card-content">
+                            <p>Stop wasting time posting randomly. We develop a structured social media strategy that delivers consistent, high-value content.</p>
+                            <ul>
+                                <li>Audience & Content Pillars</li>
+                                <li>Monthly Content Planning</li>
+                                <li>Analytics & Tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card" onclick="this.classList.toggle('active')">
+                        <div class="card-header">
+                            <div>
+                                <span class="service-num">PHASE 03</span>
+                                <h3>Full Growth Strategy</h3>
+                            </div>
+                            <div class="toggle-icon"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="card-content">
+                            <p>Ideal for major launches. This comprehensive service builds your entire go-to-market plan, including funnels and KPIs.</p>
+                            <ul>
+                                <li>Go-to-Market Strategy (GTM)</li>
+                                <li>Targeted Campaign Planning</li>
+                                <li>Digital Funnel Architecture</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card" onclick="this.classList.toggle('active')">
+                        <div class="card-header">
+                            <div>
+                                <span class="service-num">PHASE 04</span>
+                                <h3>Event Reach & Promotion</h3>
+                            </div>
+                            <div class="toggle-icon"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="card-content">
+                            <p>Dedicated frameworks for event organizers needing to maximize attendance and brand recall.</p>
+                            <ul>
+                                <li>Pre-Event Buzz & Teasers</li>
+                                <li>On-site Social Media Coordination</li>
+                                <li>Post-Event Follow-up Strategy</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta" style="padding: 80px 0; text-align: center;">
+            <div class="container">
+                <h2 style="margin-bottom: 30px;">Let's build a service package that fits your goals.</h2>
+                <a href="contact.html" class="btn btn-primary btn-large">Inquire About This Package →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" style="padding: 40px 0; text-align: center; border-top: 1px solid #eee;">
+        <div class="container">
+            <p style="color: #666;">&copy; 2025 UNAYT. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact UNAYT — Start Your Project</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+    
+    <style>
+        /* 1. NAVIGATION & BRAND COLORS */
+        :root {
+            --brand-brown: #7a5c41;
+            --soft-beige: #f9f7f2;
+        }
+
+        .active-nav {
+            color: var(--brand-brown) !important; 
+            font-weight: 700;
+            border-bottom: 2px solid var(--brand-brown);
+        }
+
+        a, button, .btn, select, input, textarea {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        /* 2. MODERN FORM AESTHETICS */
+        .contact-card {
+            max-width: 700px; 
+            margin: 0 auto; 
+            background: #ffffff; 
+            padding: 50px; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 40px rgba(122, 92, 65, 0.08);
+            border: 1px solid rgba(122, 92, 65, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: 'Manrope', sans-serif;
+            font-size: 1rem;
+            background-color: #fff;
+            outline: none;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--brand-brown);
+            box-shadow: 0 0 0 4px rgba(122, 92, 65, 0.1);
+        }
+
+        .btn-submit {
+            background-color: var(--brand-brown);
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(122, 92, 65, 0.2);
+            filter: brightness(1.1);
+        }
+
+        /* 3. SOCIAL MEDIA SECTION */
+        .social-connect {
+            text-align: center;
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .social-icon-link {
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            min-width: 80px;
+        }
+
+        .social-icon-link i {
+            font-size: 2rem;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .social-icon-link span {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+        }
+
+        /* Hover Colors */
+        .social-icon-link:hover { transform: translateY(-5px); }
+        .si-wa:hover { color: #25D366; }
+        .si-ig:hover { color: #E1306C; }
+        .si-fb:hover { color: #1877F2; }
+        .si-tw:hover { color: #000000; }
+        .si-li:hover { color: #0077B5; }
+        .si-yt:hover { color: #FF0000; }
+        .si-qu:hover { color: #B92B27; }
+        .si-rd:hover { color: #FF4500; }
+
+        #form-status {
+            margin-top: 25px;
+            font-weight: 700;
+            text-align: center;
+            min-height: 24px;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="page-header">
+        <div class="container" style="text-align: center; padding: 20px 0;">
+            <a href="index.html" class="brand-logo">
+                <img src="images/main.png" alt="UNAYT Brand Logo" style="max-height: 60px;">
+            </a>
+            
+            <nav class="main-nav" style="margin-top: 25px; display: flex; justify-content: center; gap: 30px;">
+                <a href="index.html">Home</a> 
+                <a href="about.html">About</a>
+                <a href="service.html">Services</a>
+                <a href="audit.html">Audit</a>
+                <a href="contact.html" class="active-nav">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-subpage white-bg" style="padding: 60px 0; text-align: center;">
+            <div class="container">
+                <h1 style="font-size: 2.5rem; margin-bottom: 15px;">Ready to Discuss Your Project?</h1>
+                <p class="subtext" style="color: #666;">Tell us about your brand challenge. We will get back to you within 24 hours.</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section beige-bg" style="padding: 60px 0 80px 0; background-color: var(--soft-beige);">
+            <div class="container">
+                <div class="contact-card">
+                    <form id="contact-form" action="https://formspree.io/f/xjknnywr" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="user_name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Work Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone Number (Optional)">
+                        </div>
+                        <div class="form-group">
+                            <select name="service_interest" required>
+                                <option value="" disabled selected>I need help with...</option>
+                                <option value="branding">Brand Identity & Clarity</option>
+                                <option value="social">Social Media Strategy</option>
+                                <option value="strategy">Full Growth Strategy</option>
+                                <option value="event">Event Promotion</option>
+                                <option value="other">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Describe your project, goals, and any specific questions you have..." rows="5" required></textarea>
+                        </div>
+                        <input type="text" name="_gotcha" style="display:none">
+                        <button id="submit-btn" type="submit" class="btn-submit">Send Inquiry to UNAYT →</button>
+                        <p id="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="social-connect">
+            <div class="container">
+                <p style="color: #888; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 10px;">Connect with us on Social Media</p>
+                <div class="social-icons">
+                    
+                    <a href="https://wa.me/917981839178" target="_blank" class="social-icon-link si-wa">
+                        <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+                    </a>
+
+                    <a href="https://instagram.com/unayt" target="_blank" class="social-icon-link si-ig">
+                        <i class="fab fa-instagram"></i><span>Instagram</span>
+                    </a>
+
+                    <a href="https://facebook.com/unayt" target="_blank" class="social-icon-link si-fb">
+                        <i class="fab fa-facebook-f"></i><span>Facebook</span>
+                    </a>
+
+                    <a href="https://x.com/unayt" target="_blank" class="social-icon-link si-tw">
+                        <i class="fa-brands fa-x-twitter"></i><span>X</span>
+                    </a>
+
+                    <a href="https://linkedin.com/company/unayt" target="_blank" class="social-icon-link si-li">
+                        <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
+                    </a>
+
+                    <a href="https://youtube.com/@unayt" target="_blank" class="social-icon-link si-yt">
+                        <i class="fab fa-youtube"></i><span>YouTube</span>
+                    </a>
+
+                    <a href="https://quora.com/profile/UNAYT" target="_blank" class="social-icon-link si-qu">
+                        <i class="fab fa-quora"></i><span>Quora</span>
+                    </a>
+
+                    <a href="https://reddit.com/user/unayt" target="_blank" class="social-icon-link si-rd">
+                        <i class="fab fa-reddit-alien"></i><span>Reddit</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" style="padding: 40px 0; text-align: center; border-top: 1px solid #eee; background: var(--soft-beige);">
+        <p style="font-size: 1.1rem; margin-bottom: 10px;">Email: <a href="mailto:contact@unayt.com" style="color: var(--brand-brown); font-weight: 700; text-decoration: none;">contact@unayt.com</a></p>
+        <p style="color: #999; font-size: 0.8rem;">&copy; 2025 UNAYT. All rights reserved.</p>
+    </footer>
+        
+    <script>
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("form-status");
+        const btn = document.getElementById("submit-btn");
+        const nameField = document.getElementById("user_name");
+
+        async function handleSubmit(event) {
+            event.preventDefault(); 
+            const submittedName = nameField.value;
+            const data = new FormData(event.target);
+            btn.innerHTML = "Sending Inquiry...";
+            btn.disabled = true;
+
+            fetch(event.target.action, {
+                method: 'POST',
+                body: data,
+                headers: { 'Accept': 'application/json' }
+            }).then(response => {
+                if (response.ok) {
+                    status.style.color = "var(--brand-brown)";
+                    status.innerHTML = `✨ Thank you, ${submittedName}!<br>Your message was sent successfully. We'll be in touch soon.`;
+                    form.reset(); 
+                    btn.innerHTML = "Send Inquiry to UNAYT →";
+                    btn.disabled = false;
+                } else {
+                    status.style.color = "red";
+                    status.innerHTML = "Oops! Something went wrong. Please try again.";
+                    btn.disabled = false;
+                }
+            }).catch(error => {
+                status.style.color = "red";
+                status.innerHTML = "Oops! Connection error.";
+                btn.disabled = false;
+            });
+        }
+        form.addEventListener("submit", handleSubmit);
+    </script>
+</body>
+</html>
