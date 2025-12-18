@@ -54,11 +54,12 @@ section {
 
 
 /* --- 2. TYPOGRAPHY & HEADING STYLE --- */
+/* --- 2. TYPOGRAPHY & HEADING STYLE --- */
 h1 {
-    font-size: 4.5rem; 
+    font-size: 3.2rem; /* Reduced from 4.5rem to fit the longer text */
     font-weight: 700;
-    line-height: 1.1;
-    margin-bottom: 20px;
+    line-height: 1.2;  /* Slightly increased for better readability */
+    margin-bottom: 24px;
     color: var(--color-black);
 }
 h1 strong {
@@ -846,13 +847,14 @@ h3 {
 }
 
 
-/* --- 17. SCROLL TO TOP FEATURE (Consolidated Section) --- */
+/* --- 17. SCROLL TO TOP FEATURE (Updated for Left Side) --- */
 #scroll-to-top-btn {
     position: fixed;
-    bottom: 30px; /* Moved slightly up */
-    right: 30px; /* Moved slightly inward */
-    background-color: var(--color-brown);
-    color: var(--color-white);
+    bottom: 30px; 
+    left: 30px;    /* CHANGED: This moves it to the left */
+    right: auto;   /* ADDED: This ensures it doesn't stay on the right */
+    background-color: #5a4431; /* Brand Brown */
+    color: #ffffff;
     border: none;
     border-radius: 50%;
     width: 50px;
@@ -860,45 +862,42 @@ h3 {
     font-size: 1.5rem;
     cursor: pointer;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    z-index: 9000; 
+    z-index: 9999; /* Higher z-index to stay on top of everything */
     
-    /* Display/Interaction Fixes */
     display: flex;
     justify-content: center;
     align-items: center;
-    opacity: 1;
-    visibility: hidden; /* Hide by default, JavaScript changes visibility: visible */
+    
+    /* Visibility Logic */
     transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s;
 }
 
-#scroll-to-top-btn:hover {
-    background-color: #635851;
-    transform: scale(1.05);
-}
-
-/* Class used by JavaScript to hide the button */
+/* State when hidden (JavaScript adds this class) */
 .hidden-arrow {
     opacity: 0 !important;
     visibility: hidden !important;
     pointer-events: none;
+    transform: translateY(20px);
 }
 
-/* Mobile adjustments for the button */
+/* State when visible (Standard state) */
+#scroll-to-top-btn:not(.hidden-arrow) {
+    opacity: 1;
+    visibility: visible;
+}
+
+#scroll-to-top-btn:hover {
+    background-color: #635851;
+    transform: scale(1.1);
+}
+
+/* Mobile adjustments */
 @media (max-width: 600px) {
     #scroll-to-top-btn {
         bottom: 20px;
-        right: 20px;
-        width: 40px;
-        height: 40px;
-        font-size: 1.2rem;
+        left: 20px; /* Keep it on the left for mobile too */
+        width: 45px;
+        height: 45px;
     }
 }
 
-.nav-container {
-    display: flex;
-    justify-content: space-between; 
-    align-items: center;           /* This keeps logo and text in a perfect straight line */
-    padding: 20px 0;               /* Gives space above and below the logo */
-    max-width: 1200px;             /* Keeps the content from hitting the edges of the screen */
-    margin: 0 auto;                /* Centers the whole header on the page */
-}
